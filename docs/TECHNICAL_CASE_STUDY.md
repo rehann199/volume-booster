@@ -83,7 +83,7 @@ Effects on other apps' audio, other apps' media control, the overlay, the visual
 `shared_preferences` holds equalizer state, presets, playlists, user tracks, favourites and settings. The boost level restores on launch only when Booster Memory is on.
 
 ### Ads
-A mediation SDK serves every format (app-open, banner, native, interstitial, rewarded). A local fork of its Flutter plugin adds a preload cache so banner and native ads can be warmed before their widgets mount. Placement keys are read from a remote Firestore document. The service fails closed: until one read succeeds, every placement is off, and afterwards a placement shows only if its field is literally `true`. A global kill switch and a live listener apply changes without a restart. A Pro entitlement turns all formats off. Two of three demo tracks are gated behind a rewarded ad.
+A mediation SDK serves every format (app-open, banner, native, interstitial, rewarded). A local fork of its Flutter plugin adds a preload cache so banner and native ads can be warmed before their widgets mount. Placement keys are read from a remote Firestore document. The service fails closed: until one read succeeds, every placement is off, and afterwards a placement shows only if its field is literally `true`. A global kill switch and a live listener apply changes without a restart. A Pro entitlement turns all formats off. Two of three sample tracks are gated behind a rewarded ad.
 
 ### Billing
 `in_app_purchase` on both stores, with a monthly and a yearly product and a trial offer. On Android a model collapses the base-plan and trial entries so the paywall shows the renewal price. The entitlement is cached locally.

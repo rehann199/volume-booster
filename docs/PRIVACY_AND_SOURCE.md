@@ -32,7 +32,7 @@ This section describes behaviour visible in the production project. It is not th
 - **Permissions.** Android requests notification and audio-library access at first use, microphone access only when Edge Lighting is turned on (the overlay reads the output level through the platform visualizer), Notification access only if the user opts into controlling another app's playback, and "display over other apps" for the overlay. iOS declares usage descriptions for the music library, files, microphone and tracking.
 - **Analytics and diagnostics.** A Firebase-based event layer, crash and non-fatal reporting, and performance traces. On iOS, analytics collection is held off until the App Tracking Transparency prompt has been answered.
 - **Ads.** Ads are served through a mediation SDK and can be switched off per placement from a remote configuration. A Pro subscription removes them.
-- **Network use.** Remote ad configuration, ad requests, store billing, push messaging, a store version check, and downloading demo tracks that are then cached on the device.
+- **Network use.** Remote ad configuration, ad requests, store billing, push messaging, a store version check, and downloading sample tracks that are then cached on the device.
 
 ## How the descriptions were produced
 

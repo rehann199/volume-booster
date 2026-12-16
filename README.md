@@ -65,7 +65,7 @@ Flutter · Dart · Native Kotlin (android.media.audiofx) · Native Swift (AVAudi
 <table>
   <tr>
     <td align="center"><img src="assets/screenshots/android-03-edge-lighting.webp" width="150" alt="Edge Lighting tab with speed, radius and thickness sliders and colour presets"/><br/><sub><b>Edge Lighting</b><br/>Android overlay settings</sub></td>
-    <td align="center"><img src="assets/screenshots/android-04-songs-library.webp" width="150" alt="Songs tab with playlists, search, all songs and three demo tracks"/><br/><sub><b>Songs</b><br/>Playlists and library</sub></td>
+    <td align="center"><img src="assets/screenshots/android-04-songs-library.webp" width="150" alt="Songs tab with playlists, search, all songs and three sample tracks"/><br/><sub><b>Songs</b><br/>Playlists and library</sub></td>
     <td align="center"><img src="assets/screenshots/android-05-onboarding-boost.webp" width="150" alt="Onboarding screen with a dial at 140 percent"/><br/><sub><b>Onboarding</b><br/>Boost</sub></td>
     <td align="center"><img src="assets/screenshots/android-06-onboarding-equalizer.webp" width="150" alt="Onboarding screen with equalizer sliders and preset chips"/><br/><sub><b>Onboarding</b><br/>Equalizer</sub></td>
     <td align="center"><img src="assets/screenshots/android-07-onboarding-live-test.webp" width="150" alt="Onboarding screen with a headphone graphic and a live testing player"/><br/><sub><b>Onboarding</b><br/>Live test player</sub></td>

@@ -35,7 +35,7 @@ A dial from 100 to 200 percent (default 140) with 125, 150, 175 and Max shortcut
 
 ### Music player
 - Imported files (file picker on both platforms) and, on Android, a scan of the device's audio library.
-- Three demo tracks hosted remotely and cached after the first play; two of them sit behind a rewarded ad for non-Pro users.
+- Three sample tracks hosted remotely and cached after the first play; two of them sit behind a rewarded ad for non-Pro users.
 - Playlists, favourites, queue with reorder and swipe-to-remove, shuffle, repeat with a bounded repeat count.
 - A mini player on every tab and a full Now Playing screen.
 
